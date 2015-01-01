@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.9 - 2008-05-24
+
+- EEPROM Defaults. The EEPROM where the button mappings are saved are checked on boot; if they've been wiped (from installing a new UPCB .hex firmware), it auto sets up default mappings for everything.
+- Button select USB cable can be used for xbox360 piggybacking by holding Fierce and Roundhouse when plugging in.
+- Extra 'RB4' line on the piggyback connector will go low if both start and select are pressed, so that line can go to the guide button on the 360 pad or whatever other devious stuff you want.
+- GAMECUBE! Tested and working on both original Gamecube and on Wii.
+
 ## v1.8 - 2008-03-12
 
 - NES support corrected. Pinout for a NES UPCB cable is different from what was in the previous versions. Please make sure to check the current nes.h file for the right pinout. Sorry Chaosdragon13, but it would refuse to work the way it was originally written. Flip the two pins (D-sub pins 12 and 13) and it would work just peachy.
