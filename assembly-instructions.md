@@ -37,7 +37,13 @@ The core is the 18LF4550 I/P 'PIC' microcontroller. The crystal is 20 MHz, and t
 ### Version 2.1 PCB
 
 Changes:
-- 20 pin IDC header used for button connector - easier support for buttons 7 & 8.
+- 20 pin IDC header used for button connector - support buttons 7 & 8
+- 20 pin IDC header used for Xbox360 piggyback connector - support buttons 7 & 8, and add RB4 select line for Guide button
+- 20 pin IDC header used for Dreamcast piggyback connector
+- Fix output header wiring
+- Remove power LED/availability of other LEDs
+- Added 6-pin OPT_CON connector, earmarked for additional hardware for native Dreamcast support
+- Added test pads for programming button
 
 For those who need help assembling the rev 2 board, here is the board with the resistors and capacitors labelled, and the pinout for each direction/button. Buttons are labeled in their usual Street Fighter name: JAB, STRong, FIErce, SHOrt, FORward, ROUndhouse, SELect, STArt. EX0 is the optional fourth punch button, EX1 is the optional fourth kick button.
 
