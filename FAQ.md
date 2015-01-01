@@ -39,7 +39,7 @@ Dreamcast is gonna be hard, but I havent given up hope on it. For a good while, 
 
 ###So what's this about piggybacking?
 Both of the main problem systems (DC and X360) use two wires for communication. So, it is possible to use an analog switch IC to ignore the wires from those controllers until we want them. What this means is that you can install the UPCB along side a DC or X360 PCB, connect them together all clean inside your stick, and have a Dreamcast or Xbox360 cable connecting to the jack on the back like normal. Unless they open the stick, it'll look just like the DC or Xbox360 was naturally supported.
-Piggybacked systems can NOT take advantage of button remapping, however they CAN take advantage of Tournament Mode.
+**Piggybacked systems can NOT take advantage of button remapping, however they CAN take advantage of Tournament Mode.**
 
 ###What about the Xbox?
 Xbox is now tested and working. There is not, nor will there likely ever be, support for Xbox memory cards or headsets.
