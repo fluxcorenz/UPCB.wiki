@@ -1,24 +1,36 @@
 # Changelog
 
-## v1.8
+## v1.8 - 2008-03-12
 
+- NES support corrected. Pinout for a NES UPCB cable is different from what was in the previous versions. Please make sure to check the current nes.h file for the right pinout. Sorry Chaosdragon13, but it would refuse to work the way it was originally written. Flip the two pins (D-sub pins 12 and 13) and it would work just peachy.
+
+- SNES code updated to match the newer, better NES code. Tested and works awesome, so the NES and SNES have been moved to the tested and supported list on the first post.
+
+- Sega Saturn support still doesn't work on real hardware yet, but in attempting to get it there, the code was streamlined a bunch. Previously, the Magic Box adapter would lag a bit, but with the streamlined code, it works very very well. So, the Saturn code is improved, and getting it working on real hardware is next.
+
+- PC/PS3 USB code now reports the stick to BOTH the d-pad (POV hat) and left analog stick (XY-axis). Hopefully this will help with some PS3 games, and also make it easier to use PC games, like doujin fighters/shmups, that will only use the XY axis for movement.
 
 
 ## v1.6 - 2007-07-20
 
 - Button mappings can now be made permanent by holding the programming button down and pressing Start three times. There is a different storage area for each system, so your Neogeo layout can be completely different from your PSX layout which is different from your Saturn layout, etc.
+
 - Amiga CD32 support. Big thanks to StreetSkiver for pointing me in the right direction for learning how that pad works. Untested, because I don't have a clue who actually owns a CD32.
 
 ## v1.5 - 2007-06-29
 
--PiggyBack mode is fully implemented and tested. While using a Piggyback controller, button remapping via the Programming button is NOT available, but Tournament Mode *IS* available.
--Tournament Mode is in. You can disable the Start button by pressing Select+Start+Up at any time, and re-enable the Start button by pressing Select+Start+Down. This does NOT require any special setup, it works in all configurations and systems.
+- PiggyBack mode is fully implemented and tested. While using a Piggyback controller, button remapping via the Programming button is NOT available, but Tournament Mode *IS* available.
+
+- Tournament Mode is in. You can disable the Start button by pressing Select+Start+Up at any time, and re-enable the Start button by pressing Select+Start+Down. This does NOT require any special setup, it works in all configurations and systems.
 
 ## v1.4 - 2007-06-15
 
 - On-the-fly button remapping. Hopefully I can explain this in English decently; I know I can be hard to read sometimes. If you are using the optional programming button, you can use it to remap the buttons on your stick. It works like this: Hold down the button you want to remap, hold down the programming button, hold down the buttons you want the original button to activate, and release the programming button. If there are no buttons pressed when you release the programming button, then the first button will be disabled. You can change the button mapping around, disable buttons, and make a single button press multiple console buttons. There is support for only 8 buttons to remap, so if you're using the two additional button option, then start and select can't be remapped; otherwise, they can. You CAN use this as a way to disable the start button for tournament mode; just press start, press program, release start, release program. To reset a button to original, hold down the button, press and release program. All mappings are reset when unplugged. A true tournament mode not requiring a program button is planned in the future.
+
 - Initial code for GameCube support, but doesn't work yet. I may have to write it all in Assembly to make sure the timing is right.
+
 - USB device identifier is updated based on the revision (e.g. 1.4) number and the option mode (L for LEDs, B for Buttons, X for no option 'Base', 'P' for programming) If you go into Device Manager, Human Interface Devices ->USB Human Interface Device, right click Properties, you'll see it listed under Location.
+
 - Please only select the HEX version that matches your stick. If you are not using a programming button, don't use a version ending in P. If you're not using LEDs or the extra buttons, choose the 'X' base version. You'll have better performance by matching it up as best you can.
 
 
@@ -29,7 +41,7 @@
 
 ## v1.2 - 2007-05-31
 
--All USB code consolidated into usbtemplate.c and usbtemplate.h. This should make adding other USB devices side by side a bit easier than fishing through too many files that go 4 subdirectories deep.
+- All USB code consolidated into usbtemplate.c and usbtemplate.h. This should make adding other USB devices side by side a bit easier than fishing through too many files that go 4 subdirectories deep.
 - usbtemplate.h includes the needed pin-out information for making the different USB cables.
 - Added support for EJP/Jaguar and 3DO. Both are untested.
 - Added a config.h to hold the different selectible configuration options, like LEDs and buttons on the unused lines.
