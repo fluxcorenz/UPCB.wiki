@@ -4,6 +4,8 @@
 
 ![UPCB diagram](http://i.imgur.com/5EqZFhz.jpg)
 
+[Bill of materials](bom)
+
 ## Instructables guides
 
 [How to Assemble a UPCB](http://www.instructables.com/id/ETNJA2CF23Z33K8/)
