@@ -40,3 +40,31 @@ Changes:
 For those who need help assembling the rev 2 board, here is the board with the resistors and capacitors labelled, and the pinout for each direction/button. Buttons are labeled in their usual Street Fighter name: JAB, STRong, FIErce, SHOrt, FORward, ROUndhouse, SELect, STArt. EX0 is the optional fourth punch button, EX1 is the optional fourth kick button.
 
 ![UPCB version 2.1 PCB](http://i.imgur.com/wf1rCTF.jpg)
+
+### Dreamcast piggybacking 
+
+Yes, just wire it up. Since Dreamcast pads use a common ground, you'll want to wire it up directly. Short to A, Forward to B, Up to Dpad Up, etc. The line marked RB0 should go to start. You don't have to wire Select up to anything if you dont want, but I would wire it up with a pair of diodes like this:
+
+```
+UPCB side              DC Side
+Select------+---|<|-----A
+            +---|<|-----Start
+
+-|<|- is a diode
+```
+
+So it would act as a Taunt button for the Capcom games.
+Remove the normal cable from the PCB. There are 4 wires (the fifth green one can be ignored for now) in that cable. Where the red wire went into the DC PCB, connect the VCC line from the UPCB. Black wire - GND from UPCB. White and blue are the real data lines. Connect them to DC_1 and DC_2.
+
+### Xbox360 piggybacking 
+
+Many Xbox360 pads don't use common grounds, so you have to make them use common grounds first. This requires the use of the analog switch IC's. The ones I am planning to use for mine are the MAX4611. Each chip has four lines going to it, and eight going out. If the line going in is low, it connects the two matching lines. High and it disconnects. So 3 of those chips will turn an xbox360 controller into a common ground setup.
+
+```
+UPCB side                                      Xbox360 side
+Short----------MAX4611-------------- First point for 'A' button
+                     +---------------Second point for 'A' button
+```
+
+And repeat for all 4 directions and 8 buttons.
+Again cut the cable, wire the black to GND, red to VCC, and the two data lines to X360_1 and X360_2.
