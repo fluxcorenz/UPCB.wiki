@@ -74,8 +74,8 @@ Support for recording and playback is expected, but is not implemented yet. The 
 - Gamecube cable:
   - Start: Stick is reported to D-pad only instead of both D-pad and left analog
   - Select: Stick is reported to left analog only instead of both D-pad and left analog
-  - Strong+Forward: Smash Brother Basic mode
-  - Fierce+Roundhouse: Smash Brothers Advance mode
+  - Strong+Forward: Smash Brother Basic mode - Short is shield, Jab is A, Strong is B. Double tap a direction to dash. A+B+Direction does a smash attack using the C stick. Select is a dpad down taunt.
+  - Fierce+Roundhouse: Smash Brothers Advance mode -  Buttons same as Smash Bros. Basic, but include forward as 'jump' (just the Y button), fierce as 'run', and roundhouse as 'lock'. Shield button will do a half-pull on the trigger with no click unless the 'run' button is pressed as well; then it will do a full pull with click so you can choose which type of shield you need for hit recovery, L-cancelling, whatever. 'run' button also makes the analog stick report as all of the way in the direction you want, instead of just a little bit, so you can choose to walk or run, tild or smash.'lock' button is for complex C-stick manuevers. It locks the analog stick where its at, and your stick will control the C-stick until you release the lock button. So, to do Peach's floating b-air, jump and hold up on your stick, hold the lock button, and move the stick to the left or right.
 - Genesis cable:
   - Select: Three button mode instead of default six button mode (just like the 'Mode' button on the original controller)
 
