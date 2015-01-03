@@ -1,5 +1,19 @@
 # Changelog
 
+## v1.B - 2008-06-18
+
+- USB code tweaked to support PS3 properly. Currently no Home button support, but Im working on that, and if appears that if you have an up to date firmware, Home button is not required for BC games. I played some Tekken 3 and SFA:3 just peachy with it.
+- USB buttons tweaked around to match what the PS3 expects, so Short is [], Strong is triangle, etc.
+- Added stick mode to the USB support in case any PS3 or PC games get conflicts between the XY stick and the POV hat. Holding Start when plugging in will make the POV hat (PS3 d-pad) the only one reported, and holding select when plugging in will make the XY stick (PS3 left analog stick) the only one reported. By default, both are reported.
+
+## v1.A - 2008-06-05
+
+- Gamecube Smash Brothers advanced and basic modes: Select button taunt changed to Up from down to match the SSB Melee taunt.
+- Gamecube Smash Brothers Basic mode: A+Shield presses Z button instead of the two separate buttons.
+- Gamecube normal mode: When Select is held, arcade stick controls the C-stick.
+- Full tested Saturn support. Works on real hardware and all tested converters.
+- Sega Genesis support. Works as a six button Genesis controller by default, tested in Streets of Rage 2 and SF:NC. In case any games freak out, holding Select when plugging in will force three button mode, just like the original controllers did. Note: Because of the difficulty in responding fast enough, Genesis support does not include button remapping. This will likely be added later, but its a very low priority.
+
 ## v1.9 - 2008-05-24
 
 - EEPROM Defaults. The EEPROM where the button mappings are saved are checked on boot; if they've been wiped (from installing a new UPCB .hex firmware), it auto sets up default mappings for everything.
