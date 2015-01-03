@@ -69,13 +69,13 @@ Support for recording and playback is expected, but is not implemented yet. The 
   - Program: Bootloader mode
   - Start: Stick directions are reported to XY axis (PS3 left analog) instead of both XY axis and POV simultaneously
   - Select: Stick directions are report to POV hat (PS3 D-pad) instead of both XY axis and POV simultaneously (I may have these backwards)
-  - Jab+Short: Xbox1 mode (just added in 2.5)
+  - Jab+Short: Xbox1 mode (added in 2.5)
   - Fierce+Roundhouse: Use Xbox360 piggyback
 - Gamecube cable:
   - Start: Stick is reported to D-pad only instead of both D-pad and left analog
   - Select: Stick is reported to left analog only instead of both D-pad and left analog
-  - Strong+Forward: Smash Brother Basic mode - Short is shield, Jab is A, Strong is B. Double tap a direction to dash. A+B+Direction does a smash attack using the C stick. Select is a dpad down taunt.
-  - Fierce+Roundhouse: Smash Brothers Advance mode -  Buttons same as Smash Bros. Basic, but include forward as 'jump' (just the Y button), fierce as 'run', and roundhouse as 'lock'. Shield button will do a half-pull on the trigger with no click unless the 'run' button is pressed as well; then it will do a full pull with click so you can choose which type of shield you need for hit recovery, L-cancelling, whatever. 'run' button also makes the analog stick report as all of the way in the direction you want, instead of just a little bit, so you can choose to walk or run, tild or smash.'lock' button is for complex C-stick manuevers. It locks the analog stick where its at, and your stick will control the C-stick until you release the lock button. So, to do Peach's floating b-air, jump and hold up on your stick, hold the lock button, and move the stick to the left or right.
+  - Strong+Forward: Smash Brother Basic mode - Short is shield, Jab is A, Strong is B. Double tap a direction to dash. A+B+Direction does a smash attack using the C stick. Select is a dpad up taunt. A+Shield presses Z button instead of the two separate buttons.
+  - Fierce+Roundhouse: Smash Brothers Advance mode -  Buttons same as Smash Bros. Basic, but include forward as 'jump' (just the Y button), fierce as 'run', and roundhouse as 'lock'. Shield button will do a half-pull on the trigger with no click unless the 'run' button is pressed as well; then it will do a full pull with click so you can choose which type of shield you need for hit recovery, L-cancelling, whatever. 'run' button also makes the analog stick report as all of the way in the direction you want, instead of just a little bit, so you can choose to walk or run, tilt or smash.'lock' button is for complex C-stick maneuvers. It locks the analog stick where its at, and your stick will control the C-stick until you release the lock button. So, to do Peach's floating b-air, jump and hold up on your stick, hold the lock button, and move the stick to the left or right.
 - Genesis cable:
   - Select: Three button mode instead of default six button mode (just like the 'Mode' button on the original controller)
 
