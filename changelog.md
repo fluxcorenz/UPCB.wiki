@@ -1,5 +1,15 @@
 # Changelog
 
+## v2.0 - 2008-06-28
+
+- All of the USB code has been moved away from the Microchip code I've been using until now. The new code, based on work by Brad Minch, is much easier to understand and use. With every trace of Microchip written code gone, all of the code is now be released under the GPL. All code that goes into the UPCB will remain open for everyone to use, whether added by me or someone else.
+-USB code has been split up in a way to facilitate having multiple USB cores. I've added the basis for SIXAXIS and Xbox1 cores, but has of yet they do not work on real hardware. More investigation into the what all takes place on real hardware will be needed.
+-PC USB updated so each firmware revision has a different ProductID. Now, the firmware revision and version will be displayed in the Control Panel applet.
+-Turbo support is now in. Relax, I know not everyone wants it, but it's the stepping stone I needed to tackle before record and playback gets implemented. Available for most consoles but not all (yet).
+-Fixed bug with Extra0 and Extra1 buttons in BP revision not being reported.
+-The .hex files no longer have the bootloader in them. If you're programming a PIC for the first time using a PIC programmer, burn the BOOTLOADER.HEX. If you're using the bootloader program and USB cable, you don't care about any of this, just pick the one you want an go.
+-UPCB.hex files do not include EEPROM or config settings anymore. The good part of this is that updating won't erase your button mappings. Down part is that the bootloader program will give you a scary "WARNING - Failed to program CONFIG DATA" message. You can ignore that warning, and everything will be fine.
+
 ## v1.B - 2008-06-18
 
 - USB code tweaked to support PS3 properly. Currently no Home button support, but Im working on that, and if appears that if you have an up to date firmware, Home button is not required for BC games. I played some Tekken 3 and SFA:3 just peachy with it.
