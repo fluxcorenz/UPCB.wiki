@@ -1,5 +1,16 @@
 # Changelog
 
+## v2.4 - 2008-07-23
+
+-PS3 USB code tweaked a little to get PS2 backwards compatibility working on 20 and 60 gig models. 100% success rate so far, but that's only on two models tested.
+-Tournament mode now also disables all program button functions like turbo or remapping. This is in case the program button is in potential mashing areas; an accidental turbo activation, button remapping or whatever could not only cost a match, but maybe even DQ someone.
+
+## v2.3 - 2008-07-14
+
+-Bugfix in PS3USB: Extra0 (Fourth punch) was checked for both R1 and R2, and Extra1 (Fourth kick) was not checked for anything; corrected so Fourth punch is R1 and Fourth kick is R2.
+-Bugfix in button mapping for configurations with extra buttons.
+-Added: Holding the three kicks (Short, Forward, and Roundhouse) during startup with any cable will reset all saved mappings to default.
+
 ## v2.2 - 2008-07-09
 
 -PS3 support now includes the PSX/Home button (start+select pressed together). Controller reassignment, game exiting, all of that. PS2 backwards compatibility games untested.
