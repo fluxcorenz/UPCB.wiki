@@ -3,7 +3,7 @@
 ### So how does the UPCB know which system it's connected to?
 Pins on the 15 pin connector that aren't used are tied either high or low. Based on which pins are tied where, the UPCB detects which system it is and acts accordingly. The pinouts must match what the UPCB expects exactly. The see the currently assigned values, check the [system select list](system-select-list)
 
-### Q: How would I make one of these?
+### How would I make one of these?
 Any way you like. You can make one one a breadboard, on some type of prototyping board like the one I've been testing with, etch your own PCB, have a PCB fab house make a PCB for you, whatever. Fabbed PCB's are available for sell: http://forums.shoryuken.com/showthread.php?p=3991373#post3991373 The files required to have your own manufactured are available here: [UPCB 2.1 Gerber files](https://mega.co.nz/#!vJsXxaZC!rbGeWPlXdt_uZ18HBXfW_QK9UUfnloDksZMk0fgaeW0)
 I highly recommend having a professional fab house make them; doing that many vias by hand etching your own from those files would suck.
 
@@ -78,6 +78,9 @@ Support for recording and playback is expected, but is not implemented yet. The 
   - Fierce+Roundhouse: Smash Brothers Advance mode -  Buttons same as Smash Bros. Basic, but include forward as 'jump' (just the Y button), fierce as 'run', and roundhouse as 'lock'. Shield button will do a half-pull on the trigger with no click unless the 'run' button is pressed as well; then it will do a full pull with click so you can choose which type of shield you need for hit recovery, L-cancelling, whatever. 'run' button also makes the analog stick report as all of the way in the direction you want, instead of just a little bit, so you can choose to walk or run, tilt or smash.'lock' button is for complex C-stick maneuvers. It locks the analog stick where its at, and your stick will control the C-stick until you release the lock button. So, to do Peach's floating b-air, jump and hold up on your stick, hold the lock button, and move the stick to the left or right.
 - Genesis cable:
   - Select: Three button mode instead of default six button mode (just like the 'Mode' button on the original controller)
+
+###What is the technical implementation of the turbo function?
+The fastest speed is one frame on, one frame off. Next is two frames on, two frames off; three on, three off, and so on up to 255 (a little over four seconds on, four seconds off). Frame speed is determined by an internal time where needed (USB, Neogeo) or by when the console checks the controller (NES, SNES, PSX, etc)
 
 ###I'm having a problem updating the firmware with Vista. I'm receiving an 'error 997'
 As seen at http://forum.microchip.com/tm.aspx?m=241830 - right click pdfsusb, properties, compatibility, set to XP or 2000 or so. Also check 'run as administrator' if you haven't disabled UAC.
