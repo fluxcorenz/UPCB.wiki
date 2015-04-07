@@ -1,5 +1,13 @@
 # Changelog
 
+## v2.2 - 2008-07-09
+
+-PS3 support now includes the PSX/Home button (start+select pressed together). Controller reassignment, game exiting, all of that. PS2 backwards compatibility games untested.
+-PC USB support has been removed, since the PS3 part works fine on PCs. The same stick options (default: stick is reported as both POV hat and X/Y (PS3 D-pad and Left analog respectively). Holding down Start when plugging in: POV hat/D-pad only. Holding Select when plugging in: X/Y Left analog only) remain.
+
+## v2.1 - 2008-07-02
+
+-Xbox support added. Button mapping has Fierce and Roundhouse as White and Black, and the extra buttons, if you have them, are the triggers. If any tweaks are suggested for other modes or mappings or analog/analog click support needed (maybe to work on freaky emulators or some such), feel free to request as that's easy to do.
 ## v2.0 - 2008-06-28
 
 - All of the USB code has been moved away from the Microchip code I've been using until now. The new code, based on work by Brad Minch, is much easier to understand and use. With every trace of Microchip written code gone, all of the code is now be released under the GPL. All code that goes into the UPCB will remain open for everyone to use, whether added by me or someone else.
