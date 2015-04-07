@@ -2,32 +2,33 @@
 
 ## v2.4 - 2008-07-23
 
--PS3 USB code tweaked a little to get PS2 backwards compatibility working on 20 and 60 gig models. 100% success rate so far, but that's only on two models tested.
--Tournament mode now also disables all program button functions like turbo or remapping. This is in case the program button is in potential mashing areas; an accidental turbo activation, button remapping or whatever could not only cost a match, but maybe even DQ someone.
+- PS3 USB code tweaked a little to get PS2 backwards compatibility working on 20 and 60 gig models. 100% success rate so far, but that's only on two models tested.
+- Tournament mode now also disables all program button functions like turbo or remapping. This is in case the program button is in potential mashing areas; an accidental turbo activation, button remapping or whatever could not only cost a match, but maybe even DQ someone.
 
 ## v2.3 - 2008-07-14
 
--Bugfix in PS3USB: Extra0 (Fourth punch) was checked for both R1 and R2, and Extra1 (Fourth kick) was not checked for anything; corrected so Fourth punch is R1 and Fourth kick is R2.
--Bugfix in button mapping for configurations with extra buttons.
--Added: Holding the three kicks (Short, Forward, and Roundhouse) during startup with any cable will reset all saved mappings to default.
+- Bugfix in PS3USB: Extra0 (Fourth punch) was checked for both R1 and R2, and Extra1 (Fourth kick) was not checked for anything; corrected so Fourth punch is R1 and Fourth kick is R2.
+- Bugfix in button mapping for configurations with extra buttons.
+- Added: Holding the three kicks (Short, Forward, and Roundhouse) during startup with any cable will reset all saved mappings to default.
 
 ## v2.2 - 2008-07-09
 
--PS3 support now includes the PSX/Home button (start+select pressed together). Controller reassignment, game exiting, all of that. PS2 backwards compatibility games untested.
--PC USB support has been removed, since the PS3 part works fine on PCs. The same stick options (default: stick is reported as both POV hat and X/Y (PS3 D-pad and Left analog respectively). Holding down Start when plugging in: POV hat/D-pad only. Holding Select when plugging in: X/Y Left analog only) remain.
+- PS3 support now includes the PSX/Home button (start+select pressed together). Controller reassignment, game exiting, all of that. PS2 backwards compatibility games untested.
+- PC USB support has been removed, since the PS3 part works fine on PCs. The same stick options (default: stick is reported as both POV hat and X/Y (PS3 D-pad and Left analog respectively). Holding down Start when plugging in: POV hat/D-pad only. Holding Select when plugging in: X/Y Left analog only) remain.
 
 ## v2.1 - 2008-07-02
 
--Xbox support added. Button mapping has Fierce and Roundhouse as White and Black, and the extra buttons, if you have them, are the triggers. If any tweaks are suggested for other modes or mappings or analog/analog click support needed (maybe to work on freaky emulators or some such), feel free to request as that's easy to do.
+- Xbox support added. Button mapping has Fierce and Roundhouse as White and Black, and the extra buttons, if you have them, are the triggers. If any tweaks are suggested for other modes or mappings or analog/analog click support needed (maybe to work on freaky emulators or some such), feel free to request as that's easy to do.
+
 ## v2.0 - 2008-06-28
 
 - All of the USB code has been moved away from the Microchip code I've been using until now. The new code, based on work by Brad Minch, is much easier to understand and use. With every trace of Microchip written code gone, all of the code is now be released under the GPL. All code that goes into the UPCB will remain open for everyone to use, whether added by me or someone else.
--USB code has been split up in a way to facilitate having multiple USB cores. I've added the basis for SIXAXIS and Xbox1 cores, but has of yet they do not work on real hardware. More investigation into the what all takes place on real hardware will be needed.
--PC USB updated so each firmware revision has a different ProductID. Now, the firmware revision and version will be displayed in the Control Panel applet.
--Turbo support is now in. Relax, I know not everyone wants it, but it's the stepping stone I needed to tackle before record and playback gets implemented. Available for most consoles but not all (yet).
--Fixed bug with Extra0 and Extra1 buttons in BP revision not being reported.
--The .hex files no longer have the bootloader in them. If you're programming a PIC for the first time using a PIC programmer, burn the BOOTLOADER.HEX. If you're using the bootloader program and USB cable, you don't care about any of this, just pick the one you want an go.
--UPCB.hex files do not include EEPROM or config settings anymore. The good part of this is that updating won't erase your button mappings. Down part is that the bootloader program will give you a scary "WARNING - Failed to program CONFIG DATA" message. You can ignore that warning, and everything will be fine.
+- USB code has been split up in a way to facilitate having multiple USB cores. I've added the basis for SIXAXIS and Xbox1 cores, but has of yet they do not work on real hardware. More investigation into the what all takes place on real hardware will be needed.
+- PC USB updated so each firmware revision has a different ProductID. Now, the firmware revision and version will be displayed in the Control Panel applet.
+- Turbo support is now in. Relax, I know not everyone wants it, but it's the stepping stone I needed to tackle before record and playback gets implemented. Available for most consoles but not all (yet).
+- Fixed bug with Extra0 and Extra1 buttons in BP revision not being reported.
+- The .hex files no longer have the bootloader in them. If you're programming a PIC for the first time using a PIC programmer, burn the BOOTLOADER.HEX. If you're using the bootloader program and USB cable, you don't care about any of this, just pick the one you want an go.
+- UPCB.hex files do not include EEPROM or config settings anymore. The good part of this is that updating won't erase your button mappings. Down part is that the bootloader program will give you a scary "WARNING - Failed to program CONFIG DATA" message. You can ignore that warning, and everything will be fine.
 
 ## v1.B - 2008-06-18
 
