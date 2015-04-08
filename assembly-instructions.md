@@ -2,7 +2,7 @@
 
 ## Outline
 
-![UPCB diagram](http://i.imgur.com/5EqZFhz.jpg)
+![UPCB diagram](https://raw.githubusercontent.com/wiki/fluxcorenz/UPCB/images/upcb-outline.jpeg)
 
 [Bill of materials](bom)
 
@@ -32,7 +32,7 @@ You can download the [UPCB v2.1 schematics](https://mega.co.nz/#!vJsXxaZC!rbGeWP
 
 The core is the 18LF4550 I/P 'PIC' microcontroller. The crystal is 20 MHz, and the unmarked resistors are just pull-ups, so any high resistance resistor will work (go with 4.7k ohms). C1 and C2 are just small ceramic caps; I've been using 0.1uf. Put them as close as possible to the two pairs of power pins on the PIC. The location and value of the C3 electrolytic cap is not too important; I've been using 33uF caps.
 
-![UPCB version 1.0 PCB](http://i.imgur.com/I004AJG.png)
+![UPCB version 1.0 PCB](https://raw.githubusercontent.com/wiki/fluxcorenz/UPCB/images/upcb-pcb-v1.png)
 
 ### Version 2.1 PCB
 
@@ -47,7 +47,7 @@ Changes:
 
 For those who need help assembling the rev 2 board, here is the board with the resistors and capacitors labelled, and the pinout for each direction/button. Buttons are labeled in their usual Street Fighter name: JAB, STRong, FIErce, SHOrt, FORward, ROUndhouse, SELect, STArt. EX0 is the optional fourth punch button, EX1 is the optional fourth kick button.
 
-![UPCB version 2.1 PCB](http://i.imgur.com/wf1rCTF.jpg)
+![UPCB version 2.1 PCB](https://raw.githubusercontent.com/wiki/fluxcorenz/UPCB/images/upcb-pcb-v2_1.jpeg)
 
 ### Dreamcast piggybacking 
 
