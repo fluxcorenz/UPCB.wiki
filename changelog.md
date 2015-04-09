@@ -1,5 +1,19 @@
 # Changelog
 
+## v2.5 - 2008-12-29
+
+- Tournament mode commands are the same as before (up+start+select to turn on tournament mode, down+start+select to turn off tournament mode) but tournament mode will not turn off until the start button is released (so there will not be any accidental select+start command received by the console). If you need to turn on tournament mode without the system seeing a Start+Select command, hold Up before pressing them. As requested by DeepThoughts.
+- Xbox (original) is a select-able option with a USB button select cable by holding Jab and Short when plugging in. If you have a USB->Xbox adapter, you can use that along with your button select USB cable instead of making a standalone Xbox cable if you like.
+- Expanded Xbox commands. Thanks to kiimao and DeepThoughts.
+    * Back+direction=right and left analog in that direction
+    * Back+Jab:Left Stick click
+    * Back+Short: Right Stick click
+    * For Six button sticks only:
+        * Back+Fierce=Left trigger
+        * Back+Roundhouse=Right trigger
+    
+    If both Back and Start are pressed, then the commands sent will be both the Select commands above AND the original commands.
+
 ## v2.4 - 2008-07-23
 
 - PS3 USB code tweaked a little to get PS2 backwards compatibility working on 20 and 60 gig models. 100% success rate so far, but that's only on two models tested.
