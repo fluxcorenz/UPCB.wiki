@@ -37,3 +37,13 @@ HKR10H-ND	| 1	| 0.50	10 pin IDC connector	| for optional 10 pin stick ribbon con
 HKR16H-ND	| 0-4	| 2.76	16 pin IDC connector	| One for Output header, one for button ribbon connector one for DC piggyback, one for Xbox360 piggyback. Price is for four.
 WM2004-ND	| 1	| 0.53	| 6 pin molex crimp connector	required is using the 6 pin stick connector option
 WM1114-ND	| 10	| 0.74	| molex crimp pins	Price is for all ten. Required if using 6 pin stick connector option
+
+
+## v2.1 UPCB 
+
+Replace:
+
+33uF cap with 10uF cap
+4.7kOhm resistors with 10kOhm resistors (although will work with 4.7kOhms too)
+
+16-pin IDC headers for button connector and the 2 piggybacks with 20-pin IDC headers.
