@@ -43,7 +43,8 @@ WM1114-ND	| 10	| 0.74	| molex crimp pins	Price is for all ten. Required if using
 
 Replace:
 
-33uF cap with 10uF cap
-4.7kOhm resistors with 10kOhm resistors (although will work with 4.7kOhms too)
+33uF cap with 10uF cap (optional but advised)
+
+4.7kOhm resistors with 10kOhm resistors (optional)
 
 16-pin IDC headers for button connector and the 2 piggybacks with 20-pin IDC headers.
