@@ -86,3 +86,6 @@ The fastest speed is one frame on, one frame off. Next is two frames on, two fra
 As seen at http://forum.microchip.com/tm.aspx?m=241830 - right click pdfsusb, properties, compatibility, set to XP or 2000 or so. Also check 'run as administrator' if you haven't disabled UAC.
 In device manager, select the PIC18F4550 Family Device, right click properties, power management, uncheck 'allow the computer to turn off this device'
 Run the program as admin (right click, run as admin [if this is available]). Should solve the problem.
+
+###My buttons don't seem to be working properly, help!
+Try plugging the stick in while holding down all three kick buttons. This resets the button mappings, and could well fix problems with buttons.
