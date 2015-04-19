@@ -6,9 +6,11 @@
 
 [Bill of materials](bom)
 
-## Instructables guides
+## Guides
 
-[How to Assemble a UPCB](http://www.instructables.com/id/ETNJA2CF23Z33K8/)
+[How to Assemble a UPCB (v1.0)](http://www.instructables.com/id/ETNJA2CF23Z33K8/)
+
+[Wolfsoft's UPCB v2.1 Assembly](http://wolfsoft.de/wordpress/?p=63)
 
 [How to Create a Console Cable](http://www.instructables.com/id/E9SM77YF1Y7H1KH/)
 
