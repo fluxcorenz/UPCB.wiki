@@ -24,6 +24,8 @@
 
 [How to Piggyback an Xbox360 controller](http://www.instructables.com/id/How-to-Piggyback-an-Xbox360-controller-on-a-Univer/)
 
+[Amiga cable](http://wolfsoft.de/wordpress/?p=227)
+
 ## Other
 
 ### Schematics
