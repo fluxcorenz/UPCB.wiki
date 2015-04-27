@@ -1,5 +1,9 @@
 # Changelog
 
+## v2.6 - 2015-04-27
+
+- N64 support. Default mode is to report stick as both d-pad and analog stick. Plug in while holding Start to report as d-pad only, or while holding Select to report analog only.
+
 ## v2.5 - 2008-12-29
 
 - Tournament mode commands are the same as before (up+start+select to turn on tournament mode, down+start+select to turn off tournament mode) but tournament mode will not turn off until the start button is released (so there will not be any accidental select+start command received by the console). If you need to turn on tournament mode without the system seeing a Start+Select command, hold Up before pressing them. As requested by DeepThoughts.
