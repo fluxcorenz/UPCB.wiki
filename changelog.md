@@ -2,8 +2,8 @@
 
 ## v2.7 2015-05-24
 
-Re-wrote NES code - now works much better on PAL hardware. However you will need to either modify the PAL console (shorting the diodes in the controller port PCBs) or add resistors to the NES UPCB cable. I recommend the former - it works better with piggybacked 360 controllers.
-Added a new Saturn controller variant which mimics the Saturn 3D controller in digital mode. This seems much more stable, however requires a different cable, and also doesn't currently work with Action Replay menus. I hope to fix the latter.
+- Re-wrote NES code - now works much better on PAL hardware. However you will need to either modify the PAL console (shorting the diodes in the controller port PCBs) or add resistors to the NES UPCB cable. I recommend the former - it works better with piggybacked 360 controllers.
+- Added a new Saturn controller variant which mimics the Saturn 3D controller in digital mode. This seems much more stable, however requires a different cable, and also doesn't currently work with Action Replay menus. I hope to fix the latter.
 
 ## v2.6 - 2015-04-27
 
