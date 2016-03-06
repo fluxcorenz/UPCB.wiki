@@ -61,6 +61,7 @@ D-Sub pin number:<br />`(9)(6)(7)(10)(11)(2)(3)(4)(5)(15)(12)(13)(14)`	| System:
  ` H  L  L  H   H   H  L  H  H  X`						| Unassigned
  ` H  L  L  H   H   H  H  X  X  X`						| Unassigned
  ` H  L  H  L   L   L`  		`					| Amiga CD32	
+ ` H  L  H  L   L   H`  		`					| Saturn 3D controller
  `(9)(6)(7)(10)(11)(2)(3)(4)(5)(15)(12)(13)(14)`                                | **System**		
  ` H  L  H  X   X   X`  							| Unassigned
  ` H  H  H`  			         					| Jaguar/EJP
