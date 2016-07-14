@@ -45,7 +45,7 @@ Both of the main problem systems (DC and X360) use two wires for communication. 
 Xbox is now tested and working. There is not, nor will there likely ever be, support for Xbox memory cards or headsets.
 
 ###Gamecube? N64?
-Gamecube support is in and works awesome. N64 should be dead easy to implement, but I don't have one to test with. As soon as I do, it'll be in.
+Gamecube support is in and works awesome. N64 support is in since v2.6, although I've only tested it on a PAL N64. Please report any issues.
 
 ###What's this about Smash Brothers working with a stick?
 There are two Gamecube modes specifically for Smash Brothers: one simple mode that tries to capture the ease of the Wiimote-Only control scheme from Brawl, and another advanced mode that tries to make everything possible. Please read for more information, and feel free to suggest improvements. http://forums.shoryuken.com/showpost.php?p=5171213&postcount=477
